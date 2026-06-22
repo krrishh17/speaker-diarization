@@ -1,0 +1,2 @@
+speechmatics-batch
+python-dotenv
